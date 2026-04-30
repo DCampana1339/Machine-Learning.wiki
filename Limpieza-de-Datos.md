@@ -3,5 +3,5 @@ Para poder analizar datos, es necesario tomar en cuenta que se puede trabajar co
 Para cargar un fichero, se hace uso de la librería **_pandas_**, la cual puede cargar diversos ficheros mediante la función:
 
 ``` python
-read.formato('direccion_fichero')
+pd.read.formato('direccion_fichero')
 ```
