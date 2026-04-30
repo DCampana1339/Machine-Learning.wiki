@@ -38,7 +38,7 @@ Sin embargo, no todos los ficheros usan la coma como separador. Uno de los más 
 * **'x':** De crear
 Además, se puede especificar como se usará el fichero, ya sea _"t"_ de texto o _"b"_ de binario (Para imágenes por ejemplo). El modo _"w"_ hará que el contenido del fichero original se pierda, pues crea y superpone un nuevo fichero.
 
-**Lectura de URL**
+## **Lectura de URL**
 
 Para leer un datasheet desde una URL, se puede usar la función _read_csv_ con la URL de parámetro o haciendo uso de la librería **_urllib3_** de la forma:
 ``` python
@@ -47,7 +47,7 @@ r = http.request('GET', URL) # Se indica el tipo de peticion y el URL donde se q
 r.status
 r.data
 
-**Carga de Datos de una Hoja de Cálculo**
+## **Carga de Datos de una Hoja de Cálculo**
 
 Para cargar archivos de formato xls y xlsx se usa la función:
 
