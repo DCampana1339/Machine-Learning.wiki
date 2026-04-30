@@ -46,6 +46,7 @@ http = urllib3.PoolManager() # Se habilita las peticiones
 r = http.request('GET', URL) # Se indica el tipo de peticion y el URL donde se quiere hacer la peticion
 r.status
 r.data
+```
 
 ## **Carga de Datos de una Hoja de Cálculo**
 
