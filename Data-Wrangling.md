@@ -230,3 +230,5 @@ Se entiende por agregar el aplicar una función a todos y cada uno de los grupos
 * `describe()`: Devuelve todos los estadísticos básicos sobre alguna categoría
 
 Es importante recalcar que los grupos `groupby()`se pueden tratar como cualquier dataframe. También se puede aplicar más de una operación a la vez y en las columnas deseadas con el método `agregate()`. Además, que se pueden solicitar con las operaciones personalizadas mediante funciones lambda y especificar funciones para todas las variables.
+
+## Filtrado de Datos
