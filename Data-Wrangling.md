@@ -18,8 +18,27 @@ sublist = [x for x in all_cols if x not in quit_cols] # Eliminar columnas no des
 subset = data[sublist] # Crea el nuevo DF
 ```
 
-Este ultimo tambien se puede hacer con:
+Este último también se puede hacer con:
 
 ``` python
 sublist = tolist(set(all_cols) - set(quit_cols))
 ```
+
+Adicionalmente, se puede elegir el rango de datos que se desea que aparezca
+
+``` python
+data[min:max] # Rango se elige entre un minimo y maximo
+data[data['columna'] > condicion] # Solo se muestran las filas que cumplen la condicion
+```
+
+Asimismo, se puede elegir más de una condición haciendo uso de las compuertas _AND (&)_ u _OR (|)_.
+
+Para hacer un filtro tanto en filas como columnas, se puede realizar usando 2 corchetes como parámetros, el primero correspondiente a las columnas, y el segundo a las filas. La segunda opción es usar el método `fix[filas, columnas]` (Funciona pero es obsoleto) o `loc[filas, columnas]` (Para especificar por etiqueta) y `iloc[filas, columnas]` (Para especificar por posicion).
+
+Se puede crear una columna nueva de la forma:
+
+``` python
+data[columna] = data[columna] operacion [columna2]
+```
+
+## Generación Aleatoria de Datos
