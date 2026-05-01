@@ -118,8 +118,8 @@ $$
 Esta simulación se puede realizar siguiendo los siguientes pasos:
 1. Generar 2 números aleatorios x e y entre 0 y 1
 2. Calcular $x^2 + y^2$
-    Si el valor es inferior a 1: Se encuentra dentro del círculo
-    Si el valor es superior a 1: Se encuentra fuera del círculo
+    * Si el valor es inferior a 1: Se encuentra dentro del círculo
+    * Si el valor es superior a 1: Se encuentra fuera del círculo
 3. Se calcula el número total de veces que están dentro del círculo y se divide entre el número total de intentos para obtener una probabilidad de caer dentro del círculo
 4. Se usa dicha probabilidad para aproximar el valor de $\pi$
 5. Se repite el experimento un número suficiente de veces para obtener diferentes aproximaciones de $\pi$
