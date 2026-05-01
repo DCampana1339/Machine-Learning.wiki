@@ -232,3 +232,74 @@ Se entiende por agregar el aplicar una función a todos y cada uno de los grupos
 Es importante recalcar que los grupos `groupby()`se pueden tratar como cualquier dataframe. También se puede aplicar más de una operación a la vez y en las columnas deseadas con el método `agregate()`. Además, que se pueden solicitar con las operaciones personalizadas mediante funciones lambda y especificar funciones para todas las variables.
 
 ## Filtrado de Datos
+
+Se puede filtrar elementos en base a ciertas propiedades de los grupos. Esto se puede hacer mediante la función `filter()` y una función lambda.
+
+``` python
+double_group['Age'].filter(lambda x: x.sum()>2400) # Entrega los valores que cumplen la condicion
+```
+
+### Transformación de variables
+
+También se puede usar el método `transform()` para hacer una transformación matemática a los elementos de una columna numérica
+
+``` python
+zscore = lambda x: (x - x.mean())/x.std()
+double_group.transform(zscore) # Entrega todos los datos estandarizados, es decir, si se grafican estos valores entrega una Campana de Gauss
+
+fill_na_mean = lambda x: x.fillna(x.mean()) # Rellenar los valores NaN con el promedio
+double_group.transform(fill_na_mean)
+```
+
+### Operaciones diversas
+* `.head(1)`: Devuelva la primera ocurrencia de cada categoría
+* `.tail(1)`: Devuelva la última ocurrencia de cada categoría
+* `.nth(n)`: Devuelva la n-ésima ocurrencia de cada categoría
+* `.sort_values(['columnaA', 'columnaB'])`: Ordena las columnas segun lo que se pida
+
+## Conjunto de Entrenamiento y Testing
+
+Dividir un dataframe en un conjunto de entrenamiento y testing es común en Machine Learning. Un dataset se divide en:
+
+### Training Dataset:
+Dataset con el cual se determinan parámetros y cálculos con el cual se entrenará el modelo
+
+### Testing Dataset
+Dataset con el cual se verifica la eficacia del modelo y se usa para realizar pruebas. Obteniendo un porcentaje de fiabilidad
+
+Estos modelos previenen que exista problemas como overfitting, que indica cuando un modelo se adapta bastante bien a un dataset, pero con nuevos datos del mismo tipo, no predice correctamente o no sabe como actuar con este. Para poder realizar esto, se puede perfectamente dividir el dataset por porcentajes. Para ello se utilizará la librería *_sklearn_*. Existen varios métodos para hacer ello:
+
+### Usando distribucion normal
+
+``` python
+import pandas as pd
+data = pd.read_csv('../dataset/archivo.txt')
+n = len(data)
+
+a = np.random.randn(n)    # Definir un conjunto de numeros aleatorios que siguen la distribucion normal
+plt.hist(a)               # Graficar para comprobar
+
+check = (a<0.8)           # Establecer la condicion de todos los numeros aleatorios menos a 0.8
+plt.hist(check)           # Graficar para comprobar
+
+training = data[check]    # Establecer el training dataset con los numeros aleatorios que cumplan la condicion
+testing = data[~check]    # Establecer el testing dataset con los numeros aleatorios que no cumplan la condicion
+```
+### Libreria sklearn
+
+``` python
+from sklearn.cross_validation import train_test_split
+
+train, test = train_test_split(data, test_size=0.2) # Separa los datos del dataset entre training y testing
+```
+
+### Usando shuffle
+``` python
+import numpy as np
+import sklearn
+
+data = sklearn.utils.shuffle(data) # Mezclar los datos
+cut_id = int(0.75*len(data))       # Determinar indice de corte
+train_data = data[:cut_id]         # Datos desde el primero hasta el 75% de los datos
+test_data = data[cut_id+1:]        # Datos desde el 75% de los datos hasta el ultimo
+```
