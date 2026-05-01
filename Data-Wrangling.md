@@ -124,3 +124,30 @@ Esta simulación se puede realizar siguiendo los siguientes pasos:
 4. Se usa dicha probabilidad para aproximar el valor de $\pi$
 5. Se repite el experimento un número suficiente de veces para obtener diferentes aproximaciones de $\pi$
 6. Se promedian aquellas aproximaciones para obtener un valor final
+
+En python se puede realizar de la siguiente forma:
+
+``` python
+pi_avg = 0
+n = number # number es el numero de muestras que se desea que tenga el experimento
+pi_value_list = []
+
+for i in range(k): # k es el numero de veces que se desea que se repita el experimento
+    value = 0
+    x = np.random.uniform(0, 1, n).tolist()
+    y = np.random.uniform(0, 1, n).tolist()
+    for j in range(n):
+        z = np.sqrt(x[j]*x[j] + y[j]*y[j])
+        if z < 1:
+            value += 1
+    float_value = float(value)
+    pi_value = float_value * 4/n
+    pi_value_list.append(pi_value)
+    pi_avg = pi_value
+pi = pi_avg/k
+
+print(pi)
+plt.plot(pi_value_list)
+```
+
+Se puede almacenar esta función con n y k como parámetros de esta.
