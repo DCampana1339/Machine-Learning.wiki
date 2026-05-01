@@ -1,10 +1,10 @@
 ## Resumen de los Datos, Dimensiones y Estructuras
 
-Se conoce un método para obtener los valores que se evalúan en la tabla este es _data.columns.values_
+Se conoce un método para obtener los valores que se evalúan en la tabla este es `data.columns.values`
 
-Asimismo, existe el método _.shape_ para acceder al número de filas y columnas.
+Asimismo, existe el método `.shape` para acceder al número de filas y columnas.
 
-También existe el método _.describe()_ el cual devuelve por columna una serie de estadísticas las cuales son:
+También existe el método `.describe()` el cual devuelve por columna una serie de estadísticas las cuales son:
 * **count:** Cantidad de datos analizados
 * **mean:** Promedio de datos analizados
 * **min:** Valor mínimo hallado
@@ -13,7 +13,7 @@ También existe el método _.describe()_ el cual devuelve por columna una serie 
 * **75%:** Dato hallado al ordenar de manera creciente
 * **max:** Valor máximo hallado
 
-Para observar el tipo de dato presente en cada columna se usa el parámetro _.dtypes_
+Para observar el tipo de dato presente en cada columna se usa el parámetro `.dtypes`
 
 ## Valores Faltantes en los Datasets
 
