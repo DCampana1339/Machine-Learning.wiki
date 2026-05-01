@@ -316,4 +316,34 @@ data2 = pd.read_csv('../dataset/archivo2.txt')
 data_merged = pd.concat([data1, data2], axis=0)
 ```
 
-Este metodo concatena los datasets uno encima de otro. Se le conoce como data scrambling.
+Este metodo concatena los datasets uno encima de otro. Se le conoce como data scrambling. Para concatenar muchos más datasets, a nivel de cientos o miles, se puede desarrollar de la forma:
+
+``` python
+import pandas as pd
+
+# Primer paso, cargar el primer dataset para leer los datos
+
+data = pd.read_csv(../datasets/001.csv)
+data.shape
+
+# Hacer un bucle para recorrer todos los fichero,
+# Tener una consistencia en el nombre de los ficheros
+# Importar uno por uno y apendizarlos al final del primer fichero
+# Repetir bucle
+
+filepath = '../datasets'
+
+for i in range(2, 333): # Sabiendo el rango de tamano de datos
+    # Determinar nombre del archivo
+    if i < 10:
+        filename = '00'+str(i)
+    elif i < 100:
+        filemane = '0'+str(i)
+    else: 
+         filename = str(i)
+    
+    file = filepath + filename + '.csv'           # Crear el nombre
+    temp_data = pd.read_csv(file)                 # Importar fichero
+    
+    data = pd.concat([data, temp_data], axis = 0) # Apendizar fichero al anterior
+```
