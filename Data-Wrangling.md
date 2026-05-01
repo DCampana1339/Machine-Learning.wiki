@@ -89,3 +89,16 @@ plt.hist(data)
 ```
 
 ## Distribución normal
+
+También conocida como Distribución Gaussiana es una distribución que explica a medida que el número de muestras va aumentando la forma que van tomando los datos es de una Campana de Gauss. Los parámetros que guían esta distribución es la media y la desviación típica. La media suele ser 0 y la desviación estándar es 1.
+
+En python, se puede generar esta distribución con la función `randn()`
+
+``` python
+data = np.random.randn(n_muestras)
+x = range(min, max)
+plt.plot(x, data)
+```
+
+## Simulación de Monte-Carlo
+
