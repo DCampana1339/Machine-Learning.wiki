@@ -106,3 +106,11 @@ plt.plot(x, data)
 
 ## Simulación de Monte-Carlo
 
+Teniendo un círculo de radio R, circunscrito en un cuadrado de lado 2R. Para calcular las probabilidades de elegir una variable y que esta se encuentre dentro del círculo se puede aplicar la siguiente operación:
+
+$$
+\frac{P(\text{Caer en círculo})}{P(\text{Caer en cuadrado})}
+= \frac{\text{Área}(\text{Círculo})}{\text{Área}(\text{Cuadrado})}
+= \frac{\pi R^2}{4R^2}
+= \frac{\pi}{4}
+$$
