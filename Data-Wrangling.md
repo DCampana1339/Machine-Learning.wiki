@@ -78,7 +78,7 @@ Cuando se habla de una variable aleatoria el conteo de cuantas veces ocurre esa 
 
 ## Distribución Uniforme
 
-<img width="500" height="327" alt="image" src="https://github.com/user-attachments/assets/a4cc256e-3029-48d8-b18d-6bb841698d90" />
+<img width="644" height="378" alt="image" src="https://github.com/user-attachments/assets/97b002c8-e6fc-4397-9005-a2f7dbb36e0e" />
 
 Dentro de 2 extremos a y b se tiene la misma probabilidad de que ocurran cualquiera de las variables que se encuentran en dicho rango, es decir, son equiparables. El área formada por la función de Distribución de Probabilidad (PDF) debe ser igual a 1.
 
