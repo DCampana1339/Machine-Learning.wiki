@@ -55,3 +55,21 @@ La forma clásica de generar un número aleatorio es entre 0 y 1 y se hace de la
 ``` python
 number = np.random.random()
 ```
+
+Para otros métodos se puede usar el paquete _random_
+``` python
+number = np.randrange(min, max)
+```
+
+También se puede usar la función `shuffle` de **_numpy_** para mezclar los datos pertenecientes a una lista, o _choice_ para escoger un objeto.
+
+``` python
+np.random.suffle(a) # a es parámetro para una lista
+np.random.choice(a)
+```
+
+Para poder fijar o acceder a los valores de un número aleatorio en concreto, es importante fijar la semila de la generación de datos aleatorios. Esto se logra de la forma:
+``` python
+np.random.seed(numero)
+```
+Es importante establecer semillas para poder reproducir diferentes experimentos y guardar sus resultados.
