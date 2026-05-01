@@ -151,3 +151,19 @@ plt.plot(pi_value_list)
 ```
 
 Se puede almacenar esta función con n y k como parámetros de esta.
+
+## Generación de Dummy Data Frames
+
+Lista de números aleatorios los cuales generan un df de valores aleatorios que ejemplifican y comprueban que los casos se ejecuten correctamente. Un ejemplo de creación es:
+
+``` python
+data = pd.DataFrame(
+{
+'A': np.random.randn(10)
+'B': 1.5 + 2.5 * np.random.randn(10)
+'C': np.random.uniform(5, 32, 10)
+})
+```
+
+## Variables categóricas
+
