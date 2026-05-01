@@ -222,7 +222,7 @@ for names, groups in double_group:
 
 Se entiende por agregar el aplicar una función a todos y cada uno de los grupos a la vez y obtener un resultado para ese grupo en particular.
 
-## Operaciones sobre datos agrupados
+### Operaciones sobre datos agrupados
 
 * `sum()`: Suma todos los datos pertenecientes a una categoría
 * `mean()`: Devuelve el promedio de los datos pertenecientes a alguna categoría
