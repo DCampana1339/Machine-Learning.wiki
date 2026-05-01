@@ -78,6 +78,8 @@ Cuando se habla de una variable aleatoria el conteo de cuantas veces ocurre esa 
 
 ## Distribución Uniforme
 
+<img width="500" height="327" alt="image" src="https://github.com/user-attachments/assets/a4cc256e-3029-48d8-b18d-6bb841698d90" />
+
 Dentro de 2 extremos a y b se tiene la misma probabilidad de que ocurran cualquiera de las variables que se encuentran en dicho rango, es decir, son equiparables. El área formada por la función de Distribución de Probabilidad (PDF) debe ser igual a 1.
 
 En python, se pueden generar números con esta distribución de la forma:
@@ -89,6 +91,8 @@ plt.hist(data)
 ```
 
 ## Distribución normal
+
+<img width="593" height="383" alt="image" src="https://github.com/user-attachments/assets/ac56e396-a5e0-4081-987e-ef2251b19dd7" />
 
 También conocida como Distribución Gaussiana es una distribución que explica a medida que el número de muestras va aumentando la forma que van tomando los datos es de una Campana de Gauss. Los parámetros que guían esta distribución es la media y la desviación típica. La media suele ser 0 y la desviación estándar es 1.
 
