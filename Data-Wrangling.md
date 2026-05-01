@@ -167,3 +167,66 @@ data = pd.DataFrame(
 
 ## Variables categóricas
 
+Se cera un data frame con diversas categorías que se relacionarán con el df original para hacer un análisis categórico. Un ejemplo de aquello puede ser:
+``` python
+gender = ['Male', 'Female']
+class = ['Poor', 'Middle Class', 'Rich']
+gender_data = []
+class_data = []
+
+for i in range(0, 500):
+    gender_data.append(np.random.choice(gender))
+    class_data.append(np.random.choice(class))
+n = 500
+height = 160 + 30*np.random.randn(n)
+age = 30 + 12*np.randon.randn(n)
+
+data = pd.DataFrame(
+{
+'Gender': gender_data,
+'Economic Status': class_data,
+'Height': height,
+'Age': age
+})
+```
+## Agrupación de Datos
+
+Se realiza un agrupamiento de datos en base a una categoría en específico. Por ejemplo:
+
+``` python
+grouped_gender = data.groupby('Gender')
+grouped_gender.groups
+
+for names, groups in grouped_geneder:
+    print(names)
+    print(groups)
+```
+
+En ese ejemplo se imprime el df dividido por categoría (Male y Female). También se puede imprimir solo los valores en los que aparezca una categoría sleeccionada de la forma:
+
+``` python
+grouped_gender.get_group('female')
+```
+
+También se puede agrupar más de una columna, en este caso se crearán tantas categorías como combinaciones posibles entre las categorías (sin repetir) de las columnas.
+
+``` python
+double_group = data.groupby(['Gender', 'Economic Status'])
+
+for names, groups in double_group:
+    print(names)
+    print(groups)
+```
+
+## Agregación de Datos:
+
+Se entiende por agregar el aplicar una función a todos y cada uno de los grupos a la vez y obtener un resultado para ese grupo en particular.
+
+# Operaciones sobre datos agrupados
+
+* `sum()`: Suma todos los datos pertenecientes a una categoría
+* `mean()`: Devuelve el promedio de los datos pertenecientes a alguna categoría
+* `size()`: Devuelve el tamaño de muestras de datos pertenecientes a alguna categoría
+* `describe()`: Devuelve todos los estadísticos básicos sobre alguna categoría
+
+Es importante recalcar que los grupos `groupby()`se pueden tratar como cualquier dataframe. También se puede aplicar más de una operación a la vez y en las columnas deseadas con el método `agregate()`. Además, que se pueden solicitar con las operaciones personalizadas mediante funciones lambda y especificar funciones para todas las variables.
