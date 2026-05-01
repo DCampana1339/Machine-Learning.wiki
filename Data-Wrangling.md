@@ -73,3 +73,19 @@ Para poder fijar o acceder a los valores de un número aleatorio en concreto, es
 np.random.seed(numero)
 ```
 Es importante establecer semillas para poder reproducir diferentes experimentos y guardar sus resultados.
+
+Cuando se habla de una variable aleatoria el conteo de cuantas veces ocurre esa variable para un valor en concreto se llama función de distribución de Probabilidad, siendo el histograma la mejor forma de representar esta función. Esta se puede definir por la función de distribución acumulada.
+
+## Distribución Uniforme
+
+Dentro de 2 extremos a y b se tiene la misma probabilidad de que ocurran cualquiera de las variables que se encuentran en dicho rango, es decir, son equiparables. El área formada por la función de Distribución de Probabilidad (PDF) debe ser igual a 1.
+
+En python, se pueden generar números con esta distribución de la forma:
+
+``` python
+data = np.random.uniform(min, max, n) # n es el tamaño de muestra
+%matplotlib inline # Para observar la distribucion de datos mediante un histograma
+plt.hist(data)
+```
+
+## Distribución normal
