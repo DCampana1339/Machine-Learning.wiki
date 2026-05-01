@@ -54,3 +54,23 @@ data['columna'].fillna(data['columna'].main()
 ```
 
 Asimismo, la función posee el parámetro _method_ donde se puede especificar como reemplazar valores; por ejemplo, se tiene _ffil_ de forma que los valores no nulos se copien hacia adelante en caso de encontrar un valor nulo. _bfill_ hace que los calores nulos se llene con el siguiente valor no nulo.
+
+## Variables dummy
+
+Las variables categóricas (cualitativas) pueden ser representadas de otra forma si presentan dos o más categorías. A esta representación se le conoce como suelen tomar dos valores 0 y 1, donde el 0 indica que la variable no pertenece a una categoría, mientras que el 1 si.
+
+Esta variable se puede determinar de la siguiente forma:
+
+``` python
+pd.get_dummies(data['columna'], prefix='columna')
+```
+
+Si se deseara crear una función para crear variables dummy y agregarlas al dataframe como columna se puede realizar de la siguiente forma:
+
+``` python
+def createDummies(df, var_name): # Se crea funcion siendo df el dataframe y var_name la columna
+    dummy = pd.get_dummies(df[var_name], prefix=var_name)
+    df = df.drop(var_name, axis=1)
+    df = pd.concat([df, dummy], axis=1) # Se elimina la columna original y se reemplaza por la columna dummy
+    return df
+```
