@@ -303,3 +303,17 @@ cut_id = int(0.75*len(data))       # Determinar indice de corte
 train_data = data[:cut_id]         # Datos desde el primero hasta el 75% de los datos
 test_data = data[cut_id+1:]        # Datos desde el 75% de los datos hasta el ultimo
 ```
+## Concatenar datasets por filas
+
+En caso de que existan varios datasets pertenecientes a una misma base de datos conjunta, se deben concatenar los datos para poder analizar estos. Para poder concatenar estos datos se hace lo siguiente:
+
+``` python
+import pandas as pd
+
+data1 = pd.read_csv('../dataset/archivo1.txt')
+data2 = pd.read_csv('../dataset/archivo2.txt')
+
+data_merged = pd.concat([data1, data2], axis=0)
+```
+
+Este metodo concatena los datasets uno encima de otro. Se le conoce como data scrambling.
