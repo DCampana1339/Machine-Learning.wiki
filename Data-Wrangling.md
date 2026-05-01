@@ -42,3 +42,16 @@ data[columna] = data[columna] operacion [columna2]
 ```
 
 ## Generación Aleatoria de Datos
+
+Función que al ser ejecutada crea una serie de números los cuales asemejarán ser aleatorios mas tras una gran cantidad de números (millones), empezará a seguir un patrón, estos son conocidos como números pseudoaleatorios. Estos son importantes en el análisis predictivo, sobre todo en simulaciones de modelo probabilísticos para entender como actúa el modelo ante distintos casos generados de manera aleatoria.
+
+Una forma útil de generar estos valores en Python es haciendo uso de la librería _numpy_ usando métodos por ejemplo:
+
+``` python
+number = np.random.randint(min, max) # Genera un numero entero aleatorio en un rango determinado
+```
+
+La forma clásica de generar un número aleatorio es entre 0 y 1 y se hace de la forma:
+``` python
+number = np.random.random()
+```
