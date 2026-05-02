@@ -379,3 +379,27 @@ El número de filas será igual al número de filas comunes que tengan ambos dat
 * A Inner Join B tendrá 30 filas
 Básicamente es la intersección de dos conjuntos
 
+### Left Join
+Devuelve un data frame con las filas que tuvieran un valor en el dataset de la izquierda, sin importar si tienen correspondencia en el de la derecha o no. Las filas del data frame final que no correspondan a ninguna fila del data frame derecho, tendrán NA's en las columnas del data frame derecho. El número de filas será igual al número de filas del data frame izquierdo.
+**Ejemplo:**
+* A tiene 60 filas
+* B tiene 50 filas
+* A Left Join B tendrá 60 filas
+Básicamente es el dataset de la izquierda más su intersección
+
+### Right Join
+Devuelve un data frame con las filas que tuvieran un valor en el dataset de la derecha, sin importar si tienen correspondencia en el de la izquierda o no. Las filas del data frame final que no correspondan a ninguna fila del data frame izquierdo, tendrán NA's en las columnas del data frame derecho. El número de filas será igual al número de filas del data frame derecho.
+**Ejemplo:**
+* A tiene 60 filas
+* B tiene 50 filas
+* A Left Join B tendrá 50 filas
+Básicamente es el dataset de la izquierda más su intersección
+
+### Outer Join
+Devuelve un dataframe con todas las filas de ambos, reemplazando las ausencias de uno o de otro con Nas en la región específica. Las filas del data frame final que no correspondan a ninguna fila del data frame derecho, o izquierdo, tendrán Nas en las columnas del data frame derecho o izquierdo. El número de filas será igual al máximo número de filas de ambos data frames.
+**Ejemplo:**
+* A tiene 60 filas
+* B tiene 50 filas
+* A y B comparten 30 filas
+* A Outer Join B tendrá 60+50-30= 80 filas
+Básicamente es la unión de los datasets
