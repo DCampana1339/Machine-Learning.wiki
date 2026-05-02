@@ -347,3 +347,35 @@ for i in range(2, 333): # Sabiendo el rango de tamano de datos
     
     data = pd.concat([data, temp_data], axis = 0) # Apendizar fichero al anterior
 ```
+
+## Joins de datasets
+
+A veces es requerido poder combinar los datos de dos columnas que no coinciden en el mismo tipo de columnas entre si, pero que si es importante que en ciertos números de datos ya sea de una categoría especifica o mas hay un identificador especifico que es importante, ante lo cual se tiene que hacer joins para juntar estas categorías y hacer un mejor análisis.
+
+``` python
+
+
+filepath = '../datasets'
+
+data_main = pd.read_csv(filepath + 'archivo.csv', encoding='formato')
+data_2 = pd.pd.read_csv(filepath + 'archivo2.csv', encoding='formato')
+
+data_merge = pd.merge(left = data_main, right = data_2, left_on='Columna', right_on='Columna') # Mezcla ambos datasets con los datos de sus filas
+                                                                                               # y añade columnas faltantes
+
+# Para evitar duplicados
+data_merge_dp = data_merge.drop_duplicates(subset='Columna')
+```
+
+## Tipos de joins
+
+### Inner Join
+Devuelve un dataframe con las filas que tienen valor tanto en el primer como en el segundo data frame que estamos uniendo
+El número de filas será igual al número de filas comunes que tengan ambos data sets
+**Ejemplo:**
+* A tiene 50 filas
+* B tiene 60 filas
+* Ambos comparten 30 filas
+* A Inner Join B tendrá 30 filas
+Básicamente es la intersección de dos conjuntos
+
