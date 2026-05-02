@@ -403,3 +403,11 @@ Devuelve un dataframe con todas las filas de ambos, reemplazando las ausencias d
 * A y B comparten 30 filas
 * A Outer Join B tendrá 60+50-30= 80 filas
 Básicamente es la unión de los datasets
+
+## Eliminar Datos de Datasets
+
+Se puede realizar esta acción mediante filtros y eliminando casos específicos.
+
+``` python
+data_erased = data[(~data['Columna'].isin(arreglo_valor)) & (data['Columna'] != 'valor')]
+```
