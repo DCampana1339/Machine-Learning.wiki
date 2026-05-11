@@ -50,3 +50,6 @@ En resumen
 4. Calcular el p-valor asociado
 5. Comparar p-valor y nivel de significación y decidir
 
+## Test de la Chi Cuadrado
+
+$X^2 = \sum_{i=1}^{n} \frac{(Oi-Ei)^2}{Ei}$
