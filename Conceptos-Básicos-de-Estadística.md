@@ -9,4 +9,4 @@ Se toma una muestra aleatoria de la población tratando de que los individuos se
 Método:
 1. Determinar si la polación tiene una media $\mu$ = $\mu$ 0
 2. Si la media es conocida:
-$\sigma = \frac({})$
+$\sigma = \frac{\bar{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$
