@@ -12,8 +12,7 @@ Método:
     Se puede aplicar el Teorema Central del límite
         $Z = \frac{\bar{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$
 3. Si $\sigma$ es desconocida:
-    Se estima primero la desviación típica:
+    Se estima primero la desviación típica:  
         $$S=\frac{\sum{(Xi-\mu\bar{x})^2}}{n-1} \rightarrow \sigma$$
-
-    y los datos se distribuyen segun la distribucion t:
+    y los datos se distribuyen segun la distribucion t:  
         $$t=\frac{\bar{X}-\mu}{\frac{S}{\sqrt{n}}}$$
