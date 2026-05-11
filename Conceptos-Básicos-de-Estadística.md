@@ -10,4 +10,4 @@ Método:
 1. Determinar si la población tiene una media $\mu$ = $\mu$ 0
 2. Si la media es conocida:
     Se puede aplicar el Teorema Central del límite
-    $\sigma = \frac{\bar{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$
+    $Z = \frac{\bar{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$
