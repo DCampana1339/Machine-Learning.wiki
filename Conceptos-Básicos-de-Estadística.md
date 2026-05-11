@@ -14,5 +14,6 @@ Método:
 3. Si $\sigma$ es desconocida:
     Se estima primero la desviación típica:
         $$S=\frac{\sum{(Xi-\mu\bar{x})^2}}{n-1} \rightarrow \sigma$$
-    y los datos se distribuyen segun la distribucion t:\n
-        $t=\frac{\bar{X}-\mu}{\frac{S}{\sqrt{n}}}$\n
+
+    y los datos se distribuyen segun la distribucion t:
+        $$t=\frac{\bar{X}-\mu}{\frac{S}{\sqrt{n}}}$$
