@@ -7,4 +7,4 @@ Se toma una muestra aleatoria de la población tratando de que los individuos se
 *H1:* Hipótesis alternativa. Hipótesis la cual se busca determinar si es verdadera o falsa en base a un estudio estadístico.
 
 Método:
-1. Determinar si la polación tiene una media $\mu$ = $\mu$0
+1. Determinar si la polación tiene una media $\mu$ = $\mu$ 0
