@@ -39,3 +39,14 @@ p-valor < $\alpha$ $\rightarrow$ Tenemos evidencias para rechazar la hipótesis 
 <img width="353" height="184" alt="image" src="https://github.com/user-attachments/assets/8691355f-6406-49d6-9e56-ac7fe62065ea" />
 <img width="366" height="191" alt="image" src="https://github.com/user-attachments/assets/585c3421-5713-49bd-bd24-2dfaf78dfa43" />
 
+Se puede concluir si se acepta o rechaza la hipótesis nula de dos formas:
+Comparando estadísticos  
+Comparando p-valor con el nivel de significación  
+
+En resumen  
+1. Definir hipótesis nula y alternativa uni o bilateral
+2. Tomar una muestra aleatoria de tamaño n y calcular el valor del estimador
+3. Calcular el estadístico de contraste Z-valor o t-valor
+4. Calcular el p-valor asociado
+5. Comparar p-valor y nivel de significación y decidir
+
