@@ -13,6 +13,13 @@ Método:
         $Z = \frac{\bar{X}-\mu}{\frac{\sigma}{\sqrt{n}}}$
 3. Si $\sigma$ es desconocida:
     Se estima primero la desviación típica:  
-        $$S=\frac{\sum{(Xi-\mu\bar{x})^2}}{n-1} \rightarrow \sigma$$  
+        $S=\frac{\sum{(Xi-\mu\bar{x})^2}}{n-1} \rightarrow \sigma$  
     y los datos se distribuyen segun la distribucion t:  
-        $$t=\frac{\bar{X}-\mu}{\frac{S}{\sqrt{n}}}$$  
+        $t=\frac{\bar{X}-\mu}{\frac{S}{\sqrt{n}}}$  
+
+<img width="260" height="240" alt="image" src="https://github.com/user-attachments/assets/9fb3e30f-489a-48aa-9173-3ee6816e70b1" />
+
+P(X<Z1) = p1
+P(X<Z2) = p2
+P(X>Z1) = 1 - p1
+P(X>Z2) = 1 - p2
